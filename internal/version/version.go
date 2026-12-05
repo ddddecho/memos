@@ -69,3 +69,4 @@ func GetCurrentVersion() string {
 func IsDevVersion(v string) bool {
 	return v == "" || v == "dev"
 	
+}
