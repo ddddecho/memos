@@ -64,3 +64,9 @@ func Validate() error {
 func GetCurrentVersion() string {
 	return Version
 }
+
+// IsDevVersion reports whether v is an unreleased development build.
+func IsDevVersion(v string) bool {
+	return v == "" || v == "dev"
+	
+}
