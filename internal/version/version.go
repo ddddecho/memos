@@ -1,3 +1,4 @@
+// Package version exposes build version and commit metadata.
 package version
 
 import (
