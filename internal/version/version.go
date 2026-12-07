@@ -1,3 +1,4 @@
+// Package version exposes build version and commit metadata.
 package version
 
 import (
@@ -63,4 +64,10 @@ func Validate() error {
 // GetCurrentVersion returns the application version.
 func GetCurrentVersion() string {
 	return Version
+}
+
+// IsDevVersion reports whether v is an unreleased development build.
+func IsDevVersion(v string) bool {
+	return v == "" || v == "dev"
+	
 }
