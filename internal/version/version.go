@@ -1,4 +1,4 @@
-// Package version provides runtime version and VCS commit helpers.
+// Package version exposes build version and commit metadata.
 package version
 
 import (
@@ -70,4 +70,9 @@ func GetCurrentVersion() string {
 func GetCurrentCommit() string {
 	if len(Commit) > 7 { return Commit[:7] }
 	return Commit
+}
+
+// IsDevVersion reports whether v is an unreleased development build.
+func IsDevVersion(v string) bool {
+	return v == "" || v == "dev"
 }

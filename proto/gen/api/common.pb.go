@@ -252,3 +252,5 @@ func file_api_common_proto_init() {
 	file_api_common_proto_goTypes = nil
 	file_api_common_proto_depIdxs = nil
 }
+
+// Regenerated with protoc-gen-go; no schema changes.
