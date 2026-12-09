@@ -1,3 +1,4 @@
+// Package version provides runtime version and VCS commit helpers.
 package version
 
 import (
@@ -63,4 +64,10 @@ func Validate() error {
 // GetCurrentVersion returns the application version.
 func GetCurrentVersion() string {
 	return Version
+}
+
+// GetCurrentCommit returns the short VCS revision string for this build.
+func GetCurrentCommit() string {
+	if len(Commit) > 7 { return Commit[:7] }
+	return Commit
 }
